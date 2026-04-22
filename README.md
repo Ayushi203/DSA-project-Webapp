@@ -19,7 +19,13 @@ This project allows users to upload data, input values, and get predictions dire
 * Integrated with Python ML libraries
 
 ---
+### Input->>
+![Alt_Input](screenshort/input.png)
 
+### Output->>
+![Alt_Output](screenshort/Output.png)
+
+---
 ## 🛠️ Tech Stack
 
 * **Backend:** Python, Django
