@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Customer Churn Prediction</title>
+</head>
+<body>
+
+<h2>Bank Customer Churn Prediction</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    Credit Score: <input type="number" name="credit"><br><br>
+
+    Geography:
+    <select name="geo">
+        <option value="France">France</option>
+        <option value="Germany">Germany</option>
+        <option value="Spain">Spain</option>
+    </select><br><br>
+
+    Gender:
+    <select name="gender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select><br><br>
+
+    Age: <input type="number" name="age"><br><br>
+    Tenure: <input type="number" name="tenure"><br><br>
+    Balance: <input type="number" step="any" name="balance"><br><br>
+    Num Of Products: <input type="number" name="products"><br><br>
+    Has Credit Card (0/1): <input type="number" name="card"><br><br>
+    Is Active Member (0/1): <input type="number" name="active"><br><br>
+    Estimated Salary: <input type="number" step="any" name="salary"><br><br>
+
+    <button type="submit">Predict</button>
+</form>
+
+<h3>{{ result }}</h3>
+
+</body>
+</html>
